@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "catalogVersion": 2,
+ "updatedAt": "2026-12-23",
+ "flags": {
+  "volumePanel": true,
+  "launcher": true
+ },
+ "items": [
+  {
+   "id": "icons.orchid-4",
+   "type": "iconPack",
+   "name": "Orchid glyphs",
+   "devices": [
+    "phone",
+    "tablet",
+    "tv"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#140b2d",
+     "#5a2a82",
+     "#ff5ec4"
+    ],
+    "iconCount": 6
+   },
+   "thumb": {
+    "url": "thumbs/icons.orchid-4.webp",
+    "sha256": "445ef618e553ac25ca758bad35cca5e5c808bdaa4d8fb773dc84416b7565df49",
+    "bytes": 1496
+   },
+   "asset": {
+    "url": "icons/icons.orchid-4.zip",
+    "sha256": "3034b7f9aaf984e162554e2014611c52fd273c4dbbe74d3b72d27102087178f5",
+    "bytes": 8358
+   }
+  },
+  {
+   "id": "live.tide-2",
+   "type": "liveWallpaper",
+   "name": "Tide flow",
+   "devices": [
+    "phone",
+    "tablet"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#021b36",
+     "#05668d",
+     "#00a896"
+    ]
+   },
+   "thumb": {
+    "url": "thumbs/live.tide-2.webp",
+    "sha256": "f064eecf88c4f2f9eda9fc4f5bc07a59f20eeb3543b135d75ad59ee78f4e2889",
+    "bytes": 734
+   },
+   "asset": {
+    "url": "live/live.tide-2.mp4",
+    "sha256": "6d593eada904daa0cd04239567354b947b71dc35b5603923a5247cbab9575131",
+    "bytes": 25078
+   }
+  },
+  {
+   "id": "scene.ember-3",
+   "type": "scene3d",
+   "name": "Ember depth",
+   "devices": [
+    "phone",
+    "tablet"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#150a0a",
+     "#6b1a1a",
+     "#ff7a2f"
+    ],
+    "layers": [
+     {
+      "url": "3d/ember-3/layer0.webp",
+      "sha256": "e8a51756cbff9ce92eb60594e6598e50a526fbb387495a45cf96cf3157d4878c",
+      "bytes": 1862,
+      "depth": 0.1
+     },
+     {
+      "url": "3d/ember-3/layer1.webp",
+      "sha256": "80c681c626a943413bcd58ff01a53757f0f50fc05f7a91633e8937e60c7865f6",
+      "bytes": 1528,
+      "depth": 0.5
+     },
+     {
+      "url": "3d/ember-3/layer2.webp",
+      "sha256": "679555c7e5ba72c5020b19b761f4ea278cde8423b6a4cad211a489fea70a0163",
+      "bytes": 1192,
+      "depth": 1.0
+     }
+    ]
+   },
+   "thumb": {
+    "url": "thumbs/scene.ember-3.webp",
+    "sha256": "0798c5f4b5337643cf2c17eaeaf118bfce96f0175def9ced573894016f7848f7",
+    "bytes": 656
+   }
+  },
+  {
+   "id": "tvwallpaper.slate-6",
+   "type": "tvWallpaper",
+   "name": "Slate TV",
+   "devices": [
+    "tv"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#10141f",
+     "#3a4a6b",
+     "#aab8d8"
+    ],
+    "dim": 0.2
+   },
+   "thumb": {
+    "url": "thumbs/tvwallpaper.slate-6.webp",
+    "sha256": "070497f0918d50c4d294a426e3eef5e5b11c4e229be4c7aaff396720f8058cc7",
+    "bytes": 534
+   },
+   "asset": {
+    "url": "wallpapers/tvwallpaper.slate-6.webp",
+    "sha256": "7a069b9af95644f17ef34d03d14011ca3bc6e96a659e04f35e2f539da9e7716e",
+    "bytes": 2706
+   }
+  },
+  {
+   "id": "wallpaper.aurora-7",
+   "type": "wallpaper",
+   "name": "Aurora",
+   "devices": [
+    "phone",
+    "tablet"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#0b1f3a",
+     "#1b7f79",
+     "#7be0a8"
+    ],
+    "dim": 0.2
+   },
+   "thumb": {
+    "url": "thumbs/wallpaper.aurora-7.webp",
+    "sha256": "977e643385b22140dd86ca5bea9050c2f7be59e6f2aa6b89c54d450eb2315921",
+    "bytes": 704
+   },
+   "asset": {
+    "url": "wallpapers/wallpaper.aurora-7.webp",
+    "sha256": "66f756bed64276b75350d0f62f6ef573bf36608147818301c117f53ded02526c",
+    "bytes": 2190
+   }
+  },
+  {
+   "id": "wallpaper.dusk-1",
+   "type": "wallpaper",
+   "name": "Dusk",
+   "devices": [
+    "phone",
+    "tablet"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#1a1040",
+     "#6a2c70",
+     "#f08a5d"
+    ],
+    "dim": 0.2
+   },
+   "thumb": {
+    "url": "thumbs/wallpaper.dusk-1.webp",
+    "sha256": "0523861fd69bcba6ce9200aa06ec901d61584574acfcce1013ad9fe515bae367",
+    "bytes": 652
+   },
+   "asset": {
+    "url": "wallpapers/wallpaper.dusk-1.webp",
+    "sha256": "ca5508c011d8fd70438372598e7426cc5b9561b3f6536535dff977adaf114b3c",
+    "bytes": 2064
+   }
+  },
+  {
+   "id": "launcher.moss-5",
+   "type": "launcherPreset",
+   "name": "Moss layout",
+   "devices": [
+    "phone",
+    "tablet"
+   ],
+   "tags": [
+    "procedural"
+   ],
+   "minAppVersion": "26.12.23",
+   "source": "own",
+   "license": "Proprietary",
+   "addedAt": "2026-12-23",
+   "enabled": true,
+   "params": {
+    "colors": [
+     "#0d1b12",
+     "#2f5d3a",
+     "#c5d86d"
+    ],
+    "columns": 5,
+    "rows": 6,
+    "dock": 5,
+    "labels": true,
+    "drawer": "list",
+    "accent": "#c5d86d",
+    "wallpaper": "wallpaper.aurora-7",
+    "iconPack": "icons.orchid-4"
+   },
+   "thumb": {
+    "url": "thumbs/launcher.moss-5.webp",
+    "sha256": "c1bd9958476b36b01f8ecac1139d0c7463fbaab8c2258d032daa19b345e1a7e3",
+    "bytes": 644
+   }
+  }
+ ],
+ "sets": [
+  {
+   "id": "set.aurora",
+   "name": "Aurora",
+   "members": [
+    "wallpaper.aurora-7",
+    "live.tide-2",
+    "icons.orchid-4",
+    "launcher.moss-5"
+   ]
+  }
+ ]
+}

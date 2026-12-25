@@ -1,0 +1,37 @@
+{
+ "id": "launcher.moss-5",
+ "type": "launcherPreset",
+ "name": "Moss layout",
+ "devices": [
+  "phone",
+  "tablet"
+ ],
+ "tags": [
+  "procedural"
+ ],
+ "minAppVersion": "26.12.23",
+ "source": "own",
+ "license": "Proprietary",
+ "addedAt": "2026-12-23",
+ "enabled": true,
+ "params": {
+  "colors": [
+   "#0d1b12",
+   "#2f5d3a",
+   "#c5d86d"
+  ],
+  "columns": 5,
+  "rows": 6,
+  "dock": 5,
+  "labels": true,
+  "drawer": "list",
+  "accent": "#c5d86d",
+  "wallpaper": "wallpaper.aurora-7",
+  "iconPack": "icons.orchid-4"
+ },
+ "thumb": {
+  "url": "thumbs/launcher.moss-5.webp",
+  "sha256": "c1bd9958476b36b01f8ecac1139d0c7463fbaab8c2258d032daa19b345e1a7e3",
+  "bytes": 644
+ }
+}

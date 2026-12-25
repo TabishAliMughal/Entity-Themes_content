@@ -1,0 +1,16 @@
+{
+ "layers": [
+  {
+   "file": "layer0.webp",
+   "depth": 0.1
+  },
+  {
+   "file": "layer1.webp",
+   "depth": 0.5
+  },
+  {
+   "file": "layer2.webp",
+   "depth": 1.0
+  }
+ ]
+}
