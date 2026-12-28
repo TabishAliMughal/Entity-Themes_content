@@ -59,7 +59,7 @@ def make_blobs(rng):
 
 
 def thumbnail(image, path):
-    small = image.convert("RGB")
+    small = image.copy()
     small.thumbnail((360, 360))
     small.save(path, "WEBP", quality=75)
 
